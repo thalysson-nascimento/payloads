@@ -1,0 +1,65 @@
+{
+  "transaction_id": "tx_987654321",
+  "financial_summary": {
+    "total_amount": 1033587,
+    "formatted_total_amount": "R$ 10.335,87",
+    "total_installments": 12,
+    "remaining_installments": 11,
+    "total_outstanding_balance": 861325,
+    "max_anticipation_discount_available": 45520
+  },
+  "installments": [
+    {
+      "id_hash": "6cf67f0b",
+      "installment_number": 1,
+      "label": "01 de 12",
+      "due_date": "2026-01-10",
+      "original_value": 86132,
+      "formatted_original_value": "R$ 861,32",
+      "discounted_value": 86132,
+      "formatted_discounted_value": "R$ 861,32",
+      "savings": 0,
+      "status": "PAID",
+      "is_anticipatable": false
+    },
+    {
+      "id_hash": "9e3a1b2c",
+      "installment_number": 2,
+      "label": "02 de 12",
+      "due_date": "2026-02-10",
+      "original_value": 86132,
+      "formatted_original_value": "R$ 861,32",
+      "discounted_value": 84510,
+      "formatted_discounted_value": "R$ 845,10",
+      "savings": 1622,
+      "status": "OPEN",
+      "is_anticipatable": true
+    },
+    {
+      "id_hash": "2f4e5d6c",
+      "installment_number": 11,
+      "label": "11 de 12",
+      "due_date": "2026-11-10",
+      "original_value": 86132,
+      "formatted_original_value": "R$ 861,32",
+      "discounted_value": 79540,
+      "formatted_discounted_value": "R$ 795,40",
+      "savings": 6592,
+      "status": "OPEN",
+      "is_anticipatable": true
+    },
+    {
+      "id_hash": "a1b2c3d4",
+      "installment_number": 12,
+      "label": "12 de 12",
+      "due_date": "2026-12-10",
+      "original_value": 86135,
+      "formatted_original_value": "R$ 861,35",
+      "discounted_value": 78200,
+      "formatted_discounted_value": "R$ 782,00",
+      "savings": 7935,
+      "status": "OPEN",
+      "is_anticipatable": true
+    }
+  ]
+}

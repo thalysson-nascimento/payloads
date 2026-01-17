@@ -1,0 +1,33 @@
+{
+  "summary": {
+    "totalCards": 2,
+    "totalOpenInstallments": 18,
+    "eligibleForAdvance": true
+  },
+  "cards": [
+    {
+      "cardId": "card_9f3a2",
+      "alias": "Cartão Principal",
+      "brand": "VISA",
+      "lastDigits": "4321",
+      "limit": {
+        "total": 12000,
+        "available": 4200
+      },
+      "status": "ATIVO",
+      "dueDay": 10
+    },
+    {
+      "cardId": "card_7b21c",
+      "alias": "Cartão Viagens",
+      "brand": "MASTERCARD",
+      "lastDigits": "9876",
+      "limit": {
+        "total": 8000,
+        "available": 2300
+      },
+      "status": "ATIVO",
+      "dueDay": 25
+    }
+  ]
+}

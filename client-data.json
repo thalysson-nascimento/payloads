@@ -1,0 +1,9 @@
+{
+  "clientId": "c1a9f3e8d7a24bfa9c1e",
+  "name": "João Carlos da Silva",
+  "document": {
+    "type": "CPF",
+    "value": "123.456.789-00"
+  },
+  "email": "joao.silva@email.com"
+}
